@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "site": "fir-demo-4d4a1",
+    "public": "dist",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
